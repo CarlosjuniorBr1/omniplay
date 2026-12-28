@@ -1,0 +1,4 @@
+# Opcional, mas MUITO recomendado para streaming: acelera a criptografia do Telethon
+# (sem ele, o download de vídeos grandes fica limitado pela CPU).
+# Se não houver wheel para a sua versão do Python, pule este arquivo.
+cryptg>=0.4
